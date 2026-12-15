@@ -14,7 +14,7 @@
 
 ## Open source contributions
 
-- **[Google DeepMind · gbench](https://github.com/google-deepmind/gbench/pull/68)** — Added tokenizers to the categories shown by `--list`.
-- **[Obsidian Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks/pull/3970)** — Fixed a bug that removed Markdown line breaks when toggling tasks.
+- **[Google DeepMind · gbench](https://github.com/google-deepmind/gbench)**
+- **[Obsidian Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks)**
 
 <img src="contributions.svg" width="100%" alt="3D GitHub contribution calendar from December 14, 2025 to December 15, 2026" />
