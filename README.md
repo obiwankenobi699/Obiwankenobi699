@@ -7,7 +7,7 @@
       <h2>Hi, I'm Obi</h2>
       <p>I'm a full-stack developer and machine learning engineer.</p>
       <p>I build web apps, train computer vision models that run offline, and write Python scripts to automate repetitive tasks.</p>
-      <p>Delhi, India · <strong>Open to work</strong> · <a href="https://linkedin.com/in/obiwankenobi699">Connect on LinkedIn</a></p>
+      <p>Delhi, India · <strong>Open to work</strong> 
     </td>
   </tr>
 </table>
